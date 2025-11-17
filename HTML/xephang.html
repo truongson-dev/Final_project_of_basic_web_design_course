@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SuperSports</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/CSS/xephang.css">
+  
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <img src="/img/logo.png" alt="SuperSports" class="logo">
+            <span class="logo-text">SuperSports</span>
+        </div>
+        <nav class="nav">
+            <a href="trangchu.html" >Trang chủ</a>
+            <div class="dropdown">
+                <a href="sanpham.html" class="dropdown-toggle">Sản phẩm</a>
+                <div class="dropdown-menu">
+                    <a href="quanaonam.html">Quần áo nam</a>
+                    <a href="#">Quần áo nữ</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Đặt sân</a>
+                <div class="dropdown-menu">
+                    <a href="Pickleball.html">Pickleball</a>
+                    <a href="Caulong.html">Cầu lông</a>
+                    <a href="bongda.html">Bóng đá</a>
+                </div>
+            </div>
+            <a href="xephang.html" class="active">Bảng xếp hạng</a>
+            <a href="ghepdoi.html">Ghép đội</a>
+            <a href="chusan.html">Dành cho chủ sân</a>
+        </nav>
+        <div class="header-right">
+            <div class="location">
+                <span class="location-icon">📍</span>
+            <div>
+                <div class="location-label">KHU VỰC</div>
+                <div class="location-value">Tô Hiến Thành, Đà Nẵng <span class="arrow">▼</span></div>
+            </div>
+            </div>
+            <div class="lang">
+                <span class="lang-flag"><img src="/img/cờ VN.jpg" alt="VN" /></span>
+                <div>
+                    <div class="lang-label">Ngôn ngữ</div>
+                    <div class="lang-value">Tiếng Việt <span class="arrow">▼</span></div>
+                </div>
+            </div>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+  <!-- HEADER -->
+  <header class="header-main"> 
+    <h1 class="header-title">Bảng Xếp Hạng</h1>
+    <p class="header-desc">SuperSports - Vinh Danh Những Ngôi Sao</p>
+
+  </header>
+
+  <main class="main-container">
+    <div class="breadcrumb">
+            <a href="trangchu.html">Trang chủ</a>
+            <span class="breadcrumb-separator">›</span>
+            <span class="breadcrumb-current">Bảng xếp hạng</span>
+        </div>
+    <!-- CHÚC MỪNG -->
+    <section class="mb-16">
+      <div class="congrats-container">
+        <img src="/img/đội tuyển vn.webp" alt="FC Sài Gòn" class="congrats-avatar">
+        <div class="congrats-content">
+          <h2 class="congrats-title">
+            <i class="fas fa-crown congrats-crown"></i>
+            Chúc Mừng Đội Vô Địch!
+          </h2>
+          <p class="congrats-message">
+            Xin chúc mừng <span style="color:#2563eb;font-weight:bold">FC Đà Nẵng</span> đã xuất sắc giành chức vô địch mùa giải với <span style="color:#b45309;font-weight:bold">25 điểm</span>!<br>
+            Đặc biệt, cầu thủ <span style="color:#2563eb;font-weight:bold">Nguyễn Văn An</span> đã góp công lớn với <span style="color:#b45309;font-weight:bold">12</span> bàn thắng và <span style="color:#b45309;font-weight:bold">5</span> kiến tạo.
+          </p>
+        </div>
+      </div>
+      
+    </section>
+
+    <!-- BẢNG XẾP HẠNG ĐỘI BÓNG -->
+    <section class="mb-16">
+      <h2 class="section-title">
+        <i class="fas fa-trophy" style="color:#fbbf24"></i> Bảng Xếp Hạng Đội Bóng
+      </h2>
+      <div class="table-container">
+        <table class="rank-table">
+          <thead>
+            <tr>
+              <th>Hạng</th>
+              <th>Đội</th>
+              <th>Trận</th>
+              <th>Thắng</th>
+              <th>Hòa</th>
+              <th>Thua</th>
+              <th>Điểm</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="rank-gold"><i class="fas fa-trophy" style="color:#fbbf24;margin-right:6px"></i>1</td>
+              <td class="team-name">FC Sài Gòn</td>
+              <td>10</td>
+              <td>8</td>
+              <td>1</td>
+              <td>1</td>
+              <td class="rank-gold">25</td>
+            </tr>
+            <tr>
+              <td class="rank-silver"><i class="fas fa-trophy" style="color:#d1d5db;margin-right:6px"></i>2</td>
+              <td class="team-name">Hà Nội United</td>
+              <td>10</td>
+              <td>7</td>
+              <td>2</td>
+              <td>1</td>
+              <td class="rank-silver">23</td>
+            </tr>
+            <tr>
+              <td class="rank-bronze"><i class="fas fa-trophy" style="color:#fb923c;margin-right:6px"></i>3</td>
+              <td class="team-name">Đà Nẵng FC</td>
+              <td>10</td>
+              <td>5</td>
+              <td>3</td>
+              <td>2</td>
+              <td class="rank-bronze">18</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="team-name">Bình Dương Stars</td>
+              <td>10</td>
+              <td>4</td>
+              <td>2</td>
+              <td>4</td>
+              <td>14</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="team-name">Cần Thơ FC</td>
+              <td>10</td>
+              <td>2</td>
+              <td>2</td>
+              <td>6</td>
+              <td>8</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CẦU THỦ XUẤT SẮC -->
+    <section class="mb-16">
+      <h2 class="section-title">
+        <i class="fas fa-star" style="color:#fbbf24"></i> Cầu Thủ Xuất Sắc
+      </h2>
+      <div class="card-grid">
+        <div class="player-card">
+          <img src="/img/Châu Bảo (12.10.2005).jpg" alt="Nguyễn Văn An" class="card-img">
+          <div class="card-content">
+            <div class="card-title">Châu Bảo</div>
+            <div class="card-team">FC Sài Gòn</div>
+            <div class="card-stats">
+              <span class="card-stat">12 Bàn thắng</span>
+              <span class="card-stat assist">5 Kiến tạo</span>
+            </div>
+          </div>
+        </div>
+        <div class="player-card">
+          <img src="/img/Phùng Vĩ Thái (22.03.2006).jpg" alt="Trần Minh Hoàng" class="card-img">
+          <div class="card-content">
+            <div class="card-title">Phùng Vĩ Thái</div>
+            <div class="card-team">Hà Nội United</div>
+            <div class="card-stats">
+              <span class="card-stat">9 Bàn thắng</span>
+              <span class="card-stat assist">7 Kiến tạo</span>
+            </div>
+          </div>
+        </div>
+        <div class="player-card">
+          <img src="/img/Lê Văn Viên (25.06.2006).jpg" alt="Lê Quang Vinh" class="card-img">
+          <div class="card-content">
+            <div class="card-title">Lê Văn Viên</div>
+            <div class="card-team">Đà Nẵng FC</div>
+            <div class="card-stats">
+              <span class="card-stat">7 Bàn thắng</span>
+              <span class="card-stat assist">4 Kiến tạo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THỦ MÔN XUẤT SẮC -->
+    <section>
+      <h2 class="section-title">
+        <i class="fas fa-gloves" style="color:#fbbf24"></i> Thủ Môn Xuất Sắc
+      </h2>
+      <div class="card-grid">
+        <div class="goalkeeper-card">
+          <img src="/img/Nguyễn Văn Huy Tuân (12.12.2001).jpg" alt="Phạm Đình Nam" class="card-img">
+          <div class="card-content">
+            <div class="card-title">Nguyễn Văn Huy Tuân</div>
+            <div class="card-team">FC Sài Gòn</div>
+            <div class="card-stats">
+              <span class="card-stat clean">6 Sạch lưới</span>
+              <span class="card-stat save">25 Cứu thua</span>
+            </div>
+          </div>
+        </div>
+        <div class="goalkeeper-card">
+          <img src="/img/Nguyễn Đức Định (20.06.2006).jpg" alt="Võ Thành Đạt" class="card-img">
+          <div class="card-content">
+            <div class="card-title">Nguyễn Đức Định</div>
+            <div class="card-team">Hà Nội United</div>
+            <div class="card-stats">
+              <span class="card-stat clean">5 Sạch lưới</span>
+              <span class="card-stat save">20 Cứu thua</span>
+            </div>
+          </div>
+        </div>
+        <div class="goalkeeper-card">
+          <img src="/img/son.jpg" alt="Ngô Anh Tuấn" class="card-img">
+          <div class="card-content">
+            <div class="card-title">Trương Thanh Sơn</div>
+            <div class="card-team">Đà Nẵng FC</div>
+            <div class="card-stats">
+              <span class="card-stat clean">4 Sạch lưới</span>
+              <span class="card-stat save">18 Cứu thua</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-main">
+   <span>Sonthaitai © 2025 – <span style="color:#e91e63;font-weight:bold;">SuperSports</span>
+  </footer>

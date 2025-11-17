@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Nhúng font chữ Jost từ Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/CSS/login.css">
+    <title>SuperSports</title>
+</head>
+  <body>
+    <div class="main">  	
+      <!-- Checkbox ẩn để chuyển đổi giữa đăng nhập và đăng ký -->
+      <input type="checkbox" id="chk" aria-hidden="true">
+        <!-- Form đăng ký -->
+        <div class="signup">
+          <form>
+            <!-- Nhấn vào tiêu đề sẽ chuyển sang form đăng nhập -->
+            <label for="chk" aria-hidden="true">Đăng ký</label>
+            <input type="text" name="txt" placeholder="Tên người dùng" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <div class="password-wrapper">
+              <input type="password" name="pswd" placeholder="Mật khẩu" required id="signup-password">
+              <button type="button" class="toggle-password" data-target="signup-password" tabindex="-1">&#128065;</button>
+            </div>
+            <button>Đăng ký</button>
+          </form>
+        </div>
+        <!-- Form đăng nhập -->
+        <div class="login">
+          <form>
+            <!-- Nhấn vào tiêu đề sẽ chuyển sang form đăng ký -->
+            <label for="chk" aria-hidden="true">Đăng nhập</label>
+            <input type="email" name="email" placeholder="Email" required>
+            <div class="password-wrapper">
+              <input type="password" name="pswd" placeholder="Mật khẩu" required id="login-password">
+              <button type="button" class="toggle-password" data-target="login-password" tabindex="-1">&#128065;</button>
+            </div>
+            <a href="#" class="forgot-link">Quên mật khẩu?</a>
+            <button type="submit"> <a href="trangchu.html">Đăng nhập</a></button>
+          </form>
+        </div>
+    </div> 
+    <script>
+      // Hiển thị/ẩn mật khẩu
+      document.querySelectorAll('.toggle-password').forEach(btn => {
+        btn.addEventListener('click', function() {
+          const input = document.getElementById(this.dataset.target);
+          if (input.type === "password") {
+            input.type = "text";
+            this.innerHTML = "&#128064;"; // icon mắt mở
+          } else {
+            input.type = "password";
+            this.innerHTML = "&#128065;"; // icon mắt đóng
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

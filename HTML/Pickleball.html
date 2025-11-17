@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperSports</title>
+    <link rel="stylesheet" href="/CSS/Pickleball.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <img src="/img/logo.png" alt="SuperSports" class="logo">
+            <span class="logo-text">SuperSports</span>
+        </div>
+       <nav class="nav">
+            <a href="trangchu.html" >Trang chủ</a>
+            <div class="dropdown">
+                <a href="sanpham.html" class="dropdown-toggle">Sản phẩm</a>
+                <div class="dropdown-menu">
+                    <a href="quanaonam.html">Quần áo nam</a>
+                    <a href="#">Quần áo nữ</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Đặt sân</a>
+                <div class="dropdown-menu">
+                    <a href="Pickleball.html" class="active">Pickleball</a>
+                    <a href="Caulong.html">Cầu lông</a>
+                    <a href="bongda.html">Bóng đá</a>
+                </div>
+            </div>
+            <a href="xephang.html">Bảng xếp hạng</a>
+            <a href="ghepdoi.html">Ghép đội</a>
+            <a href="chusan.html">Dành cho chủ sân</a>
+        </nav>
+        <div class="header-right">
+            <div class="location">
+                <span class="location-icon">📍</span>
+            <div>
+                <div class="location-label">KHU VỰC</div>
+                <div class="location-value">Tô Hiến Thành, Đà Nẵng <span class="arrow">▼</span></div>
+            </div>
+            </div>
+            <div class="lang">
+                <span class="lang-flag"><img src="/img/cờ VN.jpg" alt="VN" /></span>
+                <div>
+                    <div class="lang-label">Ngôn ngữ</div>
+                    <div class="lang-value">Tiếng Việt <span class="arrow">▼</span></div>
+                </div>
+            </div>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+    <nav class="breadcrumb">
+        <a href="trangchu.html">Trang chủ</a> &gt; <span>Pickleball</span>
+    </nav>
+    <div class="container">
+        <!-- Bộ lọc -->
+        <aside class="filter-box">
+            <h3>Chọn lọc theo:</h3>
+            <div class="filter-group">
+                <div class="filter-title">Khoảng cách</div>
+                <div><label><input type="radio" name="distance"> Gần nhất</label></div>
+                <div><label><input type="radio" name="distance"> Dưới 3 km</label></div>
+                <div><label><input type="radio" name="distance"> Dưới 5 km</label></div>
+                <div><label><input type="radio" name="distance"> Dưới 10 km</label></div>
+            </div>
+            <div class="filter-group">
+                <div class="filter-title">Tiện ích</div>
+                <div><label><input type="checkbox"> Bãi giữ xe</label></div>
+                <div><label><input type="checkbox"> Mái che</label></div>
+                <div><label><input type="checkbox"> Ghế ngồi</label></div>
+                <div><label><input type="checkbox"> Quầy nước</label></div>
+                <div><label><input type="checkbox"> Cho thuê áo tập</label></div>
+                <div><label><input type="checkbox"> Cho thuê giày</label></div>
+                <div><label><input type="checkbox"> Cho thuê dụng cụ tập</label></div>
+                <div><label><input type="checkbox"> Đặt in áo đấu</label></div>
+                <div><label><input type="checkbox"> Nước uống theo trận</label></div>
+                <div><label><input type="checkbox"> Dịch vụ quay chụp</label></div>
+                <div><label><input type="checkbox"> Thuê trọng tài</label></div>
+                <div><label><input type="checkbox"> Thuê huấn luyện viên</label></div>
+                <div><label><input type="checkbox"> Hệ thống chiếu sáng</label></div>
+                <div><label><input type="checkbox"> Hệ thống camera</label></div>
+                <div><label><input type="checkbox"> Dịch vụ cắt camera</label></div>
+                <div><label><input type="checkbox"> Phòng thay đồ</label></div>
+                <div><label><input type="checkbox"> Tổ chức giải đấu</label></div>
+                <div><label><input type="checkbox"> Nhà hàng</label></div>
+                <div><label><input type="checkbox"> Trọng tài</label></div>
+                <div><label><input type="checkbox"> Gửi xe</label></div>
+            </div>
+            <div class="filter-actions">
+                <button class="reset-btn" title="Đặt lại"><span>&#8635;</span></button>
+                <button class="apply-btn">Áp dụng</button>
+            </div>
+        </aside>
+        <!-- Danh sách sân bóng -->
+        <div class="card-list">
+                <div class="nearby-card">
+                    <img src="/img/pickleball.png" alt="Sân Pickleball Đà Nẵng">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Pickleball</div>
+                        <div class="card-title">Sân Pickleball Đà Nẵng</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.5 km</span>
+                            <span class="card-star">⭐ 4.8</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/pickleball.png" alt="Sân Pickleball Đà Nẵng">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Pickleball</div>
+                        <div class="card-title">Sân Pickleball Đà Nẵng</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.5 km</span>
+                            <span class="card-star">⭐ 4.8</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/pickleball.png" alt="Sân Pickleball Đà Nẵng">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Pickleball</div>
+                        <div class="card-title">Sân Pickleball Đà Nẵng</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.5 km</span>
+                            <span class="card-star">⭐ 4.8</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/pickleball.png" alt="Sân Pickleball Đà Nẵng">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Pickleball</div>
+                        <div class="card-title">Sân Pickleball Đà Nẵng</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.5 km</span>
+                            <span class="card-star">⭐ 4.8</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/pickleball.png" alt="Sân Pickleball Đà Nẵng">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Pickleball</div>
+                        <div class="card-title">Sân Pickleball Đà Nẵng</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.5 km</span>
+                            <span class="card-star">⭐ 4.8</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/pickleball.png" alt="Sân Pickleball Đà Nẵng">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Pickleball</div>
+                        <div class="card-title">Sân Pickleball Đà Nẵng</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.5 km</span>
+                            <span class="card-star">⭐ 4.8</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+            
+            </div>
+        </main>
+    </div>
+    <script src="/JS/Pickleball.js"></script>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-newsletter">
+                <h2>Đặt sân nhanh chóng, tiết kiệm</h2>
+                <p>Hãy đăng ký và chúng tôi sẽ gửi những ưu đãi tốt nhất cho bạn</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Địa chỉ e-mail của bạn" required>
+                    <button type="submit">Đăng kí</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="footer-col">
+                <img src="/img/logo.png" alt="Hi5port" class="footer-logo">
+                <div class="footer-address">
+                    99 Tô Hiến Thành, Phước Mỹ, Sơn Trà, Thành phố Đà Nẵng, Việt Nam
+                </div>
+                <div class="footer-contact">
+                    <div><span>📞</span> 038.999.9999</div>
+                    <div><span>✉️</span> SuperSports@gmail.com</div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quy định và chính sách</h3>
+                <ul>
+                    <li><a href="#">Hướng dẫn sử dụng</a></li>
+                    <li><a href="#">Quy chế Hoạt động ứng dụng</a></li>
+                    <li><a href="#">Thông tin về thanh toán</a></li>
+                    <li><a href="#">Chính sách bảo mật thông tin cá nhân</a></li>
+                    <li><a href="#">Thông tin chăm sóc khách hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Liên kết nhanh</h3>
+                <ul>
+                    <li><a href="trangchu.html">Trang chủ</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="#">Tin tức</a></li>
+                </ul>
+                <img src="/img/logo-1024x313.png" alt="Đã đăng ký Bộ Công Thương" class="footer-cert">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>Copyright © 2025 – <span style="color:#e91e63;font-weight:bold;">SuperSports</span>
+        </div>
+    </footer>
+</body>
+</html>

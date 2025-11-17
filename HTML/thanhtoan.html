@@ -1,0 +1,203 @@
+<!-- checkout.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SuperSports</title>
+  <link rel="stylesheet" href="/CSS/thanhtoan.css">
+</head>
+<body>
+    <!-- <script src="booking.js"></script> -->
+    <header class="header">
+        <div class="header-left">
+            <img src="/img/logo.png" alt="SuperSports" class="logo">
+            <span class="logo-text">SuperSports</span>
+        </div>
+        <nav class="nav">
+            <a href="trangchu.html" >Trang chủ</a>
+            <div class="dropdown">
+                <a href="sanpham.html" class="dropdown-toggle">Sản phẩm</a>
+                <div class="dropdown-menu">
+                    <a href="quanaonam.html">Quần áo nam</a>
+                    <a href="#">Quần áo nữ</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Đặt sân</a>
+                <div class="dropdown-menu">
+                    <a href="Pickleball.html">Pickleball</a>
+                    <a href="Caulong.html">Cầu lông</a>
+                    <a href="bongda.html">Bóng đá</a>
+                </div>
+            </div>
+            <a href="xephang.html">Bảng xếp hạng</a>
+            <a href="ghepdoi.html">Ghép đội</a>
+            <a href="chusan.html">Dành cho chủ sân</a>
+        </nav>
+        <div class="header-right">
+            <div class="location">
+                <span class="location-icon">📍</span>
+            <div>
+                <div class="location-label">KHU VỰC</div>
+                <div class="location-value">Tô Hiến Thành, Đà Nẵng <span class="arrow">▼</span></div>
+            </div>
+            </div>
+            <div class="lang">
+                <span class="lang-flag"><img src="/img/cờ VN.jpg" alt="VN" /></span>
+                <div>
+                    <div class="lang-label">Ngôn ngữ</div>
+                    <div class="lang-value">Tiếng Việt <span class="arrow">▼</span></div>
+                </div>
+            </div>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+  <div class="checkout-container">
+    <!-- Thông tin sản phẩm -->
+    <div class="product-info">
+      <div class="product-img">
+        <img src="/img/đồ bộ.jpg" alt="Quần short nam thể thao">
+      </div>
+      <div class="product-details">
+        <h2>Đồ Bộ Thể Thao</h2>
+        <div class="product-meta">
+          <span class="product-label">Giá:</span>
+          <span class="product-price">190.000đ</span>
+        </div>
+        <div class="product-meta">
+          <span class="product-label">Size:</span>
+          <select class="product-select">
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>2XL</option>
+          </select>
+        </div>
+        <div class="product-meta">
+          <span class="product-label">Chất liệu:</span>
+          <span>100% Cotton</span>
+        </div>
+        <div class="product-meta">
+          <span class="product-label">Số lượng:</span>
+          <input type="number" min="1" value="1" class="product-qty">
+        </div>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+       <!-- QR thanh toán -->
+    <div class="payment-section">
+      <h3><i class="fa-solid fa-qrcode"></i> Quét mã QR để thanh toán</h3>
+      <img class="qr-img" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://your-payment-link.com" alt="QR Thanh toán">
+    </div>
+
+    </div>
+    <!-- Đánh giá khách hàng -->
+    <div class="review-section">
+      <h3>Đánh giá từ khách hàng</h3>
+      <div class="review-list">
+        <div class="review-item">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-text">Chất vải rất mát, mặc thoải mái, giao hàng nhanh!</div>
+          <div class="review-author">- Minh Quân</div>
+        </div>
+        <div class="review-item">
+          <div class="review-stars">★★★★☆</div>
+          <div class="review-text">Đúng size, màu đẹp, sẽ ủng hộ tiếp.</div>
+          <div class="review-author">- Hồng Nhung</div>
+        </div>
+        <div class="review-item">
+          <div class="review-stars">★★★★★</div>
+          <div class="review-text">Sản phẩm tốt, giá hợp lý, rất hài lòng.</div>
+          <div class="review-author">- Văn Hùng</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sản phẩm gợi ý -->
+    <div class="suggest-section">
+      <h3>Sản phẩm gợi ý</h3>
+      <div class="suggest-list">
+        <div class="suggest-card">
+          <img src="/img/images (1).jpg" alt="Quần short kaki">
+          <div class="suggest-name">Quần short kaki nam</div>
+          <div class="suggest-price">120.000đ</div>
+        </div>
+        <div class="suggest-card">
+          <img src="/img/images (2).jpg" alt="Quần short lịch sự">
+          <div class="suggest-name">Quần short nam lịch sự</div>
+          <div class="suggest-price">140.000đ</div>
+        </div>
+        <div class="suggest-card">
+          <img src="/img/áo nam.webp" alt="Băng đô thể thao">
+          <div class="suggest-name">Băng đô thể thao</div>
+          <div class="suggest-price">45.000đ</div>
+        </div>
+        <div class="suggest-card">
+          <img src="/img/images.jpg" alt="Băng đô thể thao">
+          <div class="suggest-name">Băng đô thể thao</div>
+          <div class="suggest-price">45.000đ</div>
+        </div>
+        <div class="suggest-card">
+          <img src="/img/sp1.webp" alt="Băng đô thể thao">
+          <div class="suggest-name">Giày thể thao</div>
+          <div class="suggest-price">45.000đ</div>
+        </div>
+        <div class="suggest-card">
+          <img src="/img/sp4.webp" alt="Băng đô thể thao">
+          <div class="suggest-name">Giày thể thao</div>
+          <div class="suggest-price">45.000đ</div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-newsletter">
+                <h2>Đặt sân nhanh chóng, tiết kiệm</h2>
+                <p>Hãy đăng ký và chúng tôi sẽ gửi những ưu đãi tốt nhất cho bạn</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Địa chỉ e-mail của bạn" required>
+                    <button type="submit">Đăng kí</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="footer-col">
+                <img src="/img/logo-trang.png" alt="Hi5port" class="footer-logo">
+                <div class="footer-address">
+                    99 Tô Hiến Thành, Phước Mỹ, Sơn Trà, Thành phố Đà Nẵng, Việt Nam
+                </div>
+                <div class="footer-contact">
+                    <div><span>📞</span> 038.999.9999</div>
+                    <div><span>✉️</span> SuperSports@gmail.com</div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quy định và chính sách</h3>
+                <ul>
+                    <li><a href="#">Hướng dẫn sử dụng</a></li>
+                    <li><a href="#">Quy chế Hoạt động ứng dụng</a></li>
+                    <li><a href="#">Thông tin về thanh toán</a></li>
+                    <li><a href="#">Chính sách bảo mật thông tin cá nhân</a></li>
+                    <li><a href="#">Thông tin chăm sóc khách hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Liên kết nhanh</h3>
+                <ul>
+                    <li><a href="trangchu.html">Trang chủ</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="#">Tin tức</a></li>
+                </ul>
+                <img src="/img/logo-1024x313.png" alt="Đã đăng ký Bộ Công Thương" class="footer-cert">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>Sonthaitai © 2025 – <span style="color:#e91e63;font-weight:bold;">SuperSports</span>
+        </div>
+    </footer>
+</body>
+</html>

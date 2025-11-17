@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperSports</title>
+    <link rel="stylesheet" href="/CSS/trangchu.css">
+    <script src="/JS/trangchu.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- <script src="booking.js"></script> -->
+    <header class="header">
+        <div class="header-left">
+            <img src="/img/logo.png" alt="SuperSports" class="logo">
+            <span class="logo-text">SuperSports</span>
+        </div>
+         <nav class="nav">
+            <a href="trangchu.html" class="active">Trang chủ</a>
+            <div class="dropdown">
+                <a href="sanpham.html" class="dropdown-toggle">Sản phẩm</a>
+                <div class="dropdown-menu">
+                    <a href="quanaonam.html">Quần áo nam</a>
+                    <a href="#">Quần áo nữ</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Đặt sân</a>
+                <div class="dropdown-menu">
+                    <a href="Pickleball.html">Pickleball</a>
+                    <a href="Caulong.html">Cầu lông</a>
+                    <a href="bongda.html">Bóng đá</a>
+                </div>
+            </div>
+            <a href="xephang.html">Bảng xếp hạng</a>
+            <a href="ghepdoi.html">Ghép đội</a>
+            <a href="chusan.html">Dành cho chủ sân</a>
+        </nav>
+        <div class="header-right">
+            <div class="location">
+                <span class="location-icon">📍</span>
+            <div>
+                <div class="location-label">KHU VỰC</div>
+                <div class="location-value">Tô Hiến Thành, Đà Nẵng <span class="arrow">▼</span></div>
+            </div>
+            </div>
+            <div class="lang">
+                <span class="lang-flag"><img src="/img/cờ VN.jpg" alt="VN" /></span>
+                <div>
+                    <div class="lang-label">Ngôn ngữ</div>
+                    <div class="lang-value">Tiếng Việt <span class="arrow">▼</span></div>
+                </div>
+            </div>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+
+    
+     <div class="chatbot-icon fixed bottom-6 right-6 w-12 h-12 bg-indigo-600 text-white rounded-full shadow-lg flex items-center justify-center z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5v-4a2 2 0 012-2h10a2 2 0 012 2v4h-4M3 6h18M3 18h18" />
+        </svg>
+    </div>
+    <section class="hero">
+        <div class="hero-content">
+            <h1><span class="highlight">SuperSports - </span>Website đặt sân tập thể thao hàng đầu tại Việt Nam.</h1>
+            <p>Mang đến trải nghiệm đặt sân trực tuyến thuận tiện và linh hoạt cho người chơi.</p>
+        </div>
+    </section>
+    <section class="booking-box">
+        <h2>Đặt sân thể thao ngay</h2>
+        <p>Tìm kiếm sân chơi thể thao, thi đấu tại Đà Nẵng</p>
+        <form class="booking-form">
+            <select>
+                <option>⚽ Chọn môn thể thao</option>
+                <option>Pickleball</option>
+                <option>Tennis</option>
+                <option>Cầu lông</option>
+                <option>Bóng đá</option>
+            </select>
+            <select>
+                <option>📍 Chọn tỉnh/thành phố</option>
+                <option>Hà Nội</option>
+                <option>TP. Hồ Chí Minh</option>
+                <!-- ... -->
+            </select>
+            <select>
+                <option>📍 Chọn quận/huyện</option>
+                <option>Thanh Xuân</option>
+                <option>Cầu Giấy</option>
+                <!-- ... -->
+            </select>
+            <button type="submit">Tìm kiếm ngay</button>
+        </form>
+    </section>
+
+    <!-- Ưu đãi -->
+       <section class="promo-section">
+        <h2>Ưu đãi</h2>
+        <p>Khuyến mãi, giảm giá và ưu đãi đặc biệt dành riêng cho bạn</p>
+        <div class="promo-banner">
+            <div class="promo-content">
+                <h3>Tặng 1 nón thể thao!</h3>
+                <p>Khi đặt sân lần đầu đặt sân trên website</p>
+                <a href="#" class="promo-btn">ĐẶT SÂN NGAY</a>
+            </div>
+            <img src="/img/dự án(1).jpg" alt="Khuyến mãi" class="promo-bg">
+        </div>
+    </section>
+
+        <!-- Thêm vào sau phần ưu đãi trong project.html -->
+    <section class="nearby-section">
+        <h2>Sân tập gần bạn</h2>
+        <p class="nearby-desc">Khu vực được đề xuất gần vị trí của bạn</p>
+        <div class="nearby-filters">
+            <button class="filter-btn active">Tất cả</button>
+            <button class="filter-btn">Pickleball</button>
+            <button class="filter-btn">Tennis</button>
+            <button class="filter-btn">Cầu lông</button>
+            <button class="filter-btn">Bóng đá</button>
+        </div>
+        <div class="nearby-list">
+                <div class="nearby-card">
+                    <img src="/img/sân.jpg" alt="Sân bóng đá Viettel 2">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân bóng đá</div>
+                        <div class="card-title">Sân bóng đá Win Win</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.5 km</span>
+                            <span class="card-star">⭐ 4.8</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/sân.jpg" alt="Sân Pickleball UNION">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Pickleball</div>
+                        <div class="card-title">Sân Pickleball UNION</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 1.0 km</span>
+                            <span class="card-star">⭐ 4.9</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/sân.jpg" alt="Sân bóng Đầm Hồng 1">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân cầu lông</div>
+                        <div class="card-title">Sân bóng Thanh Sơn</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Sơn Trà</div>
+                        <div class="card-meta">
+                            <span>Cách 5.0 km</span>
+                            <span class="card-star">⭐ 5.0</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="nearby-card">
+                    <img src="/img/sân.jpg" alt="Sân bóng đá Hoàng Huy">
+                    <div class="card-info">
+                        <div class="card-time">Mở cửa: 05:00 - 22:00</div>
+                        <div class="card-type">Sân Tennis</div>
+                        <div class="card-title">Sân bóng đá Vỹ Thái</div>
+                        <div class="card-location"><span class="card-icon">📍</span>Quận Ngũ Hàng Sơn</div>
+                        <div class="card-meta">
+                            <span>Cách 7.0 km</span>
+                            <span class="card-star">⭐ 4.9</span>
+                            <button><a href="/HTML/datsan.html">Đặt ngay</a></button>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+<!-- giới thiệu -->
+<!-- Phần giới thiệu chính -->
+<section id="about" class="about-container">
+  <!-- Tiêu đề phần giới thiệu -->
+  <div class="about-header">
+    <h3 class="about-title">Về SuperSports</h3>
+    <p class="about-desc">
+      SuperSports là nền tảng hàng đầu giúp bạn đặt sân bóng đá dễ dàng và sắm đồ thể thao chất lượng cao. Chúng tôi cam kết mang đến trải nghiệm tuyệt vời cho cộng đồng yêu thể thao.
+    </p>
+  </div>
+
+  <!-- Các giá trị cốt lõi -->
+  <div class="about-values">
+    <div class="about-card">
+      <i class="fas fa-futbol about-icon"></i>
+      <h4 class="about-card-title">Đặt sân nhanh</h4>
+      <p class="about-card-desc">Tìm và đặt sân bóng đá gần bạn chỉ trong vài giây với hệ thống sân đa dạng.</p>
+    </div>
+    <div class="about-card">
+      <i class="fas fa-tshirt about-icon"></i>
+      <h4 class="about-card-title">Đồ thể thao xịn</h4>
+      <p class="about-card-desc">Mua giày, áo, và phụ kiện chính hãng từ các thương hiệu hàng đầu.</p>
+    </div>
+    <div class="about-card">
+      <i class="fas fa-headset about-icon"></i>
+      <h4 class="about-card-title">Hỗ trợ 24/7</h4>
+      <p class="about-card-desc">Đội ngũ hỗ trợ luôn sẵn sàng giải đáp mọi thắc mắc của bạn.</p>
+    </div>
+  </div>
+
+  <!-- Hành trình SuperSports -->
+  <div class="about-journey">
+    <div class="about-journey-text">
+      <h3 class="about-journey-title">Hành trình của chúng tôi</h3>
+      <p>
+        SuperSports ra đời từ niềm đam mê bóng đá, với mục tiêu mang đến sân chơi lý tưởng cho người Việt. Hàng ngàn khách hàng đã tin tưởng chúng tôi, cùng nhau tạo nên những khoảnh khắc bùng nổ trên sân cỏ.
+      </p>
+    </div>
+    <div class="about-journey-img">
+      <img src="/img/đội tuyển vn.webp" alt="Cộng đồng bóng đá">
+    </div>
+  </div>
+</section>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- loi-ich-cau-long.html -->
+<div class="maunen">
+<section class="badminton-benefit-section">
+    <div class="benefit-title-group">
+      <div class="benefit-subtitle">Lợi ích thể thao</div>
+      <h2 class="benefit-title">Cầu Lông Là Một Phong Cách Sống</h2>
+    </div>
+    <div class="benefit-content">
+      <div class="benefit-col benefit-col-left">
+        <div class="benefit-item">
+          <div class="benefit-item-title">Tăng cường sức khỏe tim mạch</div>
+          <div class="benefit-item-number">1</div>
+          <div class="benefit-item-desc">
+            Cầu lông là hoạt động đốt cháy calo hiệu quả, giúp tăng cường sức khỏe tim mạch. Khi chơi cầu lông, nhịp tim của bạn sẽ tăng lên, giúp tim hoạt động mạnh mẽ hơn và cải thiện lưu thông máu.
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item-title">Phát triển cơ bắp và sức mạnh</div>
+          <div class="benefit-item-number">2</div>
+          <div class="benefit-item-desc">
+            Cầu lông đòi hỏi sự vận động của nhiều nhóm cơ khác nhau trong cơ thể, bao gồm cơ bắp ở tay, chân, vai và lưng. Khi chơi cầu lông thường xuyên, bạn sẽ giúp tăng cường sức mạnh và độ dẻo dai của cơ bắp.
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item-title">Giảm cân</div>
+          <div class="benefit-item-number">3</div>
+          <div class="benefit-item-desc">
+            Cầu lông là một cách tuyệt vời để đốt cháy calo và giảm cân. Theo ước tính, bạn có thể đốt cháy tới 450 calo mỗi giờ khi chơi cầu lông. Điều này có thể giúp bạn đạt được và duy trì cân nặng hợp lý.
+          </div>
+        </div>
+      </div>
+      <div class="benefit-center-img">
+        <img src="/img/caulong2.png" alt="Vận động viên cầu lông" class="benefit-player-img">
+      </div>
+      <div class="benefit-col benefit-col-right">
+        <div class="benefit-item">
+          <div class="benefit-item-number">4</div>
+          <div class="benefit-item-title">Tăng cường sức khỏe tinh thần</div>
+          <div class="benefit-item-desc">
+            Cầu lông là một hoạt động giải trí giúp giảm căng thẳng và lo âu. Khi chơi cầu lông, cơ thể bạn sẽ sản sinh ra endorphin, một loại hormone có tác dụng cải thiện tâm trạng và tạo cảm giác hưng phấn.
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item-number">5</div>
+          <div class="benefit-item-title">Tăng cường khả năng phối hợp và phản xạ</div>
+          <div class="benefit-item-desc">
+            Cầu lông đòi hỏi sự phối hợp nhịp nhàng giữa tay và mắt, cũng như phản xạ nhanh nhạy. Khi chơi cầu lông thường xuyên, bạn sẽ giúp cải thiện khả năng phối hợp và phản xạ của bản thân.
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item-number">6</div>
+          <div class="benefit-item-title">Gắn kết cộng đồng</div>
+          <div class="benefit-item-desc">
+            Cầu lông là một môn thể thao phù hợp cho mọi lứa tuổi và trình độ. Bạn có thể chơi cầu lông cùng bạn bè, gia đình hoặc tham gia các câu lạc bộ cầu lông để giao lưu và kết bạn mới.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<!--  -->
+        <section class="review-section">
+        <h2 class="review-title">KHÁCH HÀNG NÓI GÌ VỀ SUPERSPORTS</h2>
+        <div class="review-slider" id="reviewSlider">
+            <div class="review-list" id="reviewList">
+                <div class="review-card">
+                    <img src="/img/son.jpg" alt="avatar" class="review-avatar">
+                    <div class="review-name">Trương Thanh Sơn</div>
+                    <div class="review-role">- 19 tuổi, cầu thủ phong trào</div>
+                    <hr> 
+                    <div class="review-content">
+                        "Đặt sân trên SuperSports rất nhanh, nhiều lựa chọn sân đẹp và giá tốt. Mình rất hài lòng!"
+                    </div>
+                </div>
+                <div class="review-card">
+                    <img src="/img/Châu Bảo (12.10.2005).jpg" alt="avatar" class="review-avatar">
+                    <div class="review-name">Châu Bảo</div>
+                    <div class="review-role">- 30 tuổi, sinh viên IT</div>
+                    <hr>
+                    <div class="review-content">
+                        "Ứng dụng dễ dùng, đặt sân tennis cuối tuần cực kỳ tiện lợi. Sẽ giới thiệu bạn bè!"
+                    </div>
+                </div>
+                <div class="review-card">
+                    <img src="/img/Lê Văn Viên (25.06.2006).jpg" alt="avatar" class="review-avatar">
+                    <div class="review-name">Lê Văn Viên</div>
+                    <div class="review-role">- 35 tuổi, huấn luyện viên</div>
+                    <hr>
+                    <div class="review-content">
+                        "Tìm sân bóng đá gần nhà rất nhanh, dịch vụ hỗ trợ tốt, đặt sân chỉ vài phút."
+                    </div>
+                </div>
+                <div class="review-card">
+                    <img src="/img/Phùng Vĩ Thái (22.03.2006).jpg" alt="avatar" class="review-avatar">
+                    <div class="review-name">Phùng Vĩ Thái</div>
+                    <div class="review-role">- 30 tuổi, nhân viên văn phòng</div>
+                    <hr>
+                    <div class="review-content">
+                        "Mình thích nhất là có thể xem đánh giá sân trước khi đặt, rất yên tâm!"
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const reviewList = document.getElementById('reviewList');
+        reviewList.innerHTML += reviewList.innerHTML; // Duplicate cards for seamless loop
+    </script>
+    
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-newsletter">
+                <h2>Đặt sân nhanh chóng, tiết kiệm</h2>
+                <p>Hãy đăng ký và chúng tôi sẽ gửi những ưu đãi tốt nhất cho bạn</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Địa chỉ e-mail của bạn" required>
+                    <button type="submit">Đăng kí</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="footer-col">
+                <img src="/img/logo-trang.png" alt="Hi5port" class="footer-logo">
+                <div class="footer-address">
+                    99 Tô Hiến Thành, Phước Mỹ, Sơn Trà, Thành phố Đà Nẵng, Việt Nam
+                </div>
+                <div class="footer-contact">
+                    <div><span>📞</span> 038.999.9999</div>
+                    <div><span>✉️</span> SuperSports@gmail.com</div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quy định và chính sách</h3>
+                <ul>
+                    <li><a href="#">Hướng dẫn sử dụng</a></li>
+                    <li><a href="#">Quy chế Hoạt động ứng dụng</a></li>
+                    <li><a href="#">Thông tin về thanh toán</a></li>
+                    <li><a href="#">Chính sách bảo mật thông tin cá nhân</a></li>
+                    <li><a href="#">Thông tin chăm sóc khách hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Liên kết nhanh</h3>
+                <ul>
+                    <li><a href="trangchu.html">Trang chủ</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="#">Tin tức</a></li>
+                </ul>
+                <img src="/img/logo-1024x313.png" alt="Đã đăng ký Bộ Công Thương" class="footer-cert">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>Sonthaitai © 2025 – <span style="color:#e91e63;font-weight:bold;">SuperSports</span>
+        </div>
+    </footer>
+</body>
+</html>

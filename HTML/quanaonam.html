@@ -1,0 +1,359 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SuperSports</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/CSS/quanaonam.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <img src="/img/logo.png" alt="SuperSports" class="logo">
+            <span class="logo-text">SuperSports</span>
+        </div>
+       <nav class="nav">
+            <a href="trangchu.html" >Trang chủ</a>
+            <div class="dropdown">
+                <a href="sanpham.html" class="dropdown-toggle">Sản phẩm</a>
+                <div class="dropdown-menu">
+                    <a href="quanaonam.html" class="active">Quần áo nam</a>
+                    <a href="#">Quần áo nữ</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Đặt sân</a>
+                <div class="dropdown-menu">
+                    <a href="Pickleball.html">Pickleball</a>
+                    <a href="Caulong.html">Cầu lông</a>
+                    <a href="bongda.html">Bóng đá</a>
+                </div>
+            </div>
+            <a href="xephang.html">Bảng xếp hạng</a>
+            <a href="ghepdoi.html">Ghép đội</a>
+            <a href="chusan.html">Dành cho chủ sân</a>
+        </nav>
+        <div class="header-right">
+            <div class="location">
+                <span class="location-icon">📍</span>
+            <div>
+                <div class="location-label">KHU VỰC</div>
+                <div class="location-value">Tô Hiến Thành, Đà Nẵng <span class="arrow">▼</span></div>
+            </div>
+            </div>
+            <div class="lang">
+                <span class="lang-flag"><img src="/img/cờ VN.jpg" alt="VN" /></span>
+                <div>
+                    <div class="lang-label">Ngôn ngữ</div>
+                    <div class="lang-value">Tiếng Việt <span class="arrow">▼</span></div>
+                </div>
+            </div>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+  <!-- Coupon -->
+  <div class="coupon-row">
+    <div class="coupon-card">
+      <i class="fa-solid fa-gift coupon-icon"></i>
+      <div class="coupon-info">
+        <div class="coupon-title">Giảm 80.000K</div>
+        <div class="coupon-min">Đơn tối thiểu 999.000K</div>
+        <div class="coupon-desc">Áp dụng toàn shop</div>
+        <div class="coupon-exp">HSD: 30.06.2025</div>
+      </div>
+      <div class="coupon-right">
+        <div class="coupon-qty">(Còn 196 lượt)</div>
+        <button class="coupon-btn">Lưu mã</button>
+      </div>
+    </div>
+    <div class="coupon-card">
+      <i class="fa-solid fa-gift coupon-icon"></i>
+      <div class="coupon-info">
+        <div class="coupon-title">Giảm 30.000K</div>
+        <div class="coupon-min">Đơn tối thiểu 250.000K</div>
+        <div class="coupon-desc">Áp dụng toàn shop</div>
+        <div class="coupon-exp">HSD: 30.06.2025</div>
+      </div>
+      <div class="coupon-right">
+        <div class="coupon-qty">(Còn 139 lượt)</div>
+        <button class="coupon-btn">Lưu mã</button>
+      </div>
+    </div>
+  </div>
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Filter -->
+    <div class="filter-panel">
+      <div class="filter-title">
+        <i class="fa-solid fa-sliders"></i> Bộ lọc
+        <span class="filter-reset">Xoá lọc</span>
+      </div>
+      <div class="filter-group">
+        <label>Giảm giá</label>
+        <div class="filter-options">
+          <button class="filter-btn">0-10%</button>
+          <button class="filter-btn">10%-50%</button>
+          <button class="filter-btn">50%-80%</button>
+        </div>
+      </div>
+      <hr class="filter-divider">
+      <div class="filter-group">
+        <label>Giá tiền</label>
+        <div class="filter-options">
+          <button class="filter-btn">0-100k</button>
+          <button class="filter-btn">100-500k</button>
+          <button class="filter-btn">500k-1000k</button>
+        </div>
+      </div>
+      <div class="size-title">
+        <label>Kích thước</label>
+        <div class="size-grid">
+            <button class="size-btn">S</button>
+            <button class="size-btn">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+            <button class="size-btn">2XL</button>
+            <button class="size-btn">3XL</button>
+            <button class="size-btn">4XL</button>
+        </div>
+        </div>
+        <div class="material-title">
+        <label>Chất liệu</label>
+        <div class="material-list">
+            <label class="material-item">
+            <input type="radio" name="material" class="material-radio">
+            <span>100% Cotton</span>
+            </label>
+            <label class="material-item">
+            <input type="radio" name="material" class="material-radio">
+            <span>Cotton x Poly x Spandex</span>
+            </label>
+            <label class="material-item">
+            <input type="radio" name="material" class="material-radio">
+            <span>Poly x Spandex</span>
+            </label>
+            <label class="material-item">
+            <input type="radio" name="material" class="material-radio">
+            <span>Nylon x Spandex</span>
+            </label>
+            <label class="material-item">
+            <input type="radio" name="material" class="material-radio">
+            <span>Cotton 60S</span>
+            </label>
+        </div>
+      </div>
+    </div>
+    <!-- Product List -->
+    <div class="product-panel">
+      <div class="product-header">
+        <span class="product-count">20 kết quả</span>
+        <div>
+          <label for="sort" style="font-weight:600;margin-right:8px;">Sắp xếp theo</label>
+          <select id="sort" class="sort-select">
+            <option>Mặc định</option>
+            <option>Giá tăng dần</option>
+            <option>Giá giảm dần</option>
+            <option>Khuyến mãi nhiều</option>
+          </select>
+        </div>
+      </div>
+      <div class="product-list">
+        <div class="product-card" >
+          <span class="product-discount">-24%</span>
+          <img src="/img/sp1.webp" alt="Quần short nam 1" class="product-img" >
+          <div class="product-name">Giày hẹ hẹ</div>
+          <div>
+            <span class="product-price">200.000đ</span>
+            <span class="product-old-price">250.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/sp2.webp" alt="Quần short nam 2" class="product-img">
+          <div class="product-name">Giày NIKE</div>
+          <div>
+            <span class="product-price">120.000đ</span>
+            <span class="product-old-price">300.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/sp3.webp" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Giày siêu xịn</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/sp4.webp" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Giày xịn xịn</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/sp5.webp"Quần short nam 3" class="product-img">
+          <div class="product-name">Giày ối dồi ôi</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/sp6.webp" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Giày cao cấp</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/images (1).jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/images (2).jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/images (3).jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/images.jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/OIP (1).jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/OIP.jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/36440608_1.jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/OIP.webp" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/bo-do-the-thao-cho-nam-yody-vn-1.webp" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Bộ đồ thể thao</div>
+          <div>
+            <span class="product-price">140.000đ</span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <span class="product-discount">-60%</span>
+          <img src="/img/đồ bộ.jpg" alt="Quần short nam 3" class="product-img">
+          <div class="product-name">Đồ bộ</div>
+          <div>
+            <span class="product-price"><a href="/HTML/thanhtoan.html">140.000đ</a></span>
+            <span class="product-old-price">350.000đ</span>
+          </div>
+        </div>
+        <!-- Thêm các sản phẩm khác tại đây -->
+      </div>
+    </div>
+  </div>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-newsletter">
+                <h2>Đặt sân nhanh chóng, tiết kiệm</h2>
+                <p>Hãy đăng ký và chúng tôi sẽ gửi những ưu đãi tốt nhất cho bạn</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Địa chỉ e-mail của bạn" required>
+                    <button type="submit">Đăng kí</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="footer-col">
+                <img src="/img/logo-trang.png" alt="Hi5port" class="footer-logo">
+                <div class="footer-address">
+                    99 Tô Hiến Thành, Phước Mỹ, Sơn Trà, Thành phố Đà Nẵng, Việt Nam
+                </div>
+                <div class="footer-contact">
+                    <div><span>📞</span> 038.999.9999</div>
+                    <div><span>✉️</span> SuperSports@gmail.com</div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quy định và chính sách</h3>
+                <ul>
+                    <li><a href="#">Hướng dẫn sử dụng</a></li>
+                    <li><a href="#">Quy chế Hoạt động ứng dụng</a></li>
+                    <li><a href="#">Thông tin về thanh toán</a></li>
+                    <li><a href="#">Chính sách bảo mật thông tin cá nhân</a></li>
+                    <li><a href="#">Thông tin chăm sóc khách hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Liên kết nhanh</h3>
+                <ul>
+                    <li><a href="trangchu.html">Trang chủ</a></li>
+                    <li><a href="#">Sản phẩm</a></li>
+                    <li><a href="#">Tin tức</a></li>
+                </ul>
+                <img src="/img/logo-1024x313.png" alt="Đã đăng ký Bộ Công Thương" class="footer-cert">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>Sonthaitai © 2025 – <span style="color:#e91e63;font-weight:bold;">SuperSports</span>
+        </div>
+    </footer>
+</body>
+</html>
